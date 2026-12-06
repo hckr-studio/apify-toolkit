@@ -11,6 +11,6 @@
     "@thi.ng/atom": "5.3.70"
   },
   "peerDependencies": {
-    "apify": "3.8.0"
+    "apify": "4.0.0"
   }
 }
