@@ -431,135 +431,135 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@dprint/android-arm64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/android-arm64@npm:0.66.2"
+"@dprint/android-arm64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/android-arm64@npm:0.66.3"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@dprint/android-x64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/android-x64@npm:0.66.2"
+"@dprint/android-x64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/android-x64@npm:0.66.3"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@dprint/darwin-arm64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/darwin-arm64@npm:0.66.2"
+"@dprint/darwin-arm64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/darwin-arm64@npm:0.66.3"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@dprint/darwin-x64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/darwin-x64@npm:0.66.2"
+"@dprint/darwin-x64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/darwin-x64@npm:0.66.3"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@dprint/freebsd-arm64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/freebsd-arm64@npm:0.66.2"
+"@dprint/freebsd-arm64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/freebsd-arm64@npm:0.66.3"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@dprint/freebsd-x64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/freebsd-x64@npm:0.66.2"
+"@dprint/freebsd-x64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/freebsd-x64@npm:0.66.3"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@dprint/linux-arm64-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-arm64-glibc@npm:0.66.2"
+"@dprint/linux-arm64-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-arm64-glibc@npm:0.66.3"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-arm64-musl@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-arm64-musl@npm:0.66.2"
+"@dprint/linux-arm64-musl@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-arm64-musl@npm:0.66.3"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@dprint/linux-loong64-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-loong64-glibc@npm:0.66.2"
+"@dprint/linux-loong64-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-loong64-glibc@npm:0.66.3"
   conditions: os=linux & cpu=loong64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-loong64-musl@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-loong64-musl@npm:0.66.2"
+"@dprint/linux-loong64-musl@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-loong64-musl@npm:0.66.3"
   conditions: os=linux & cpu=loong64 & libc=musl
   languageName: node
   linkType: hard
 
-"@dprint/linux-ppc64-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-ppc64-glibc@npm:0.66.2"
+"@dprint/linux-ppc64-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-ppc64-glibc@npm:0.66.3"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-ppc64-musl@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-ppc64-musl@npm:0.66.2"
+"@dprint/linux-ppc64-musl@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-ppc64-musl@npm:0.66.3"
   conditions: os=linux & cpu=ppc64 & libc=musl
   languageName: node
   linkType: hard
 
-"@dprint/linux-riscv64-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-riscv64-glibc@npm:0.66.2"
+"@dprint/linux-riscv64-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-riscv64-glibc@npm:0.66.3"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-riscv64-musl@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-riscv64-musl@npm:0.66.2"
+"@dprint/linux-riscv64-musl@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-riscv64-musl@npm:0.66.3"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@dprint/linux-s390x-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-s390x-glibc@npm:0.66.2"
+"@dprint/linux-s390x-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-s390x-glibc@npm:0.66.3"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-x64-glibc@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-x64-glibc@npm:0.66.2"
+"@dprint/linux-x64-glibc@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-x64-glibc@npm:0.66.3"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@dprint/linux-x64-musl@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/linux-x64-musl@npm:0.66.2"
+"@dprint/linux-x64-musl@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/linux-x64-musl@npm:0.66.3"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@dprint/win32-arm64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/win32-arm64@npm:0.66.2"
+"@dprint/win32-arm64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/win32-arm64@npm:0.66.3"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@dprint/win32-x64@npm:0.66.2":
-  version: 0.66.2
-  resolution: "@dprint/win32-x64@npm:0.66.2"
+"@dprint/win32-x64@npm:0.66.3":
+  version: 0.66.3
+  resolution: "@dprint/win32-x64@npm:0.66.3"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -627,7 +627,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr_/apify-toolkit@workspace:."
   dependencies:
-    dprint: "npm:0.66.2"
+    dprint: "npm:0.66.3"
   languageName: unknown
   linkType: soft
 
@@ -1951,29 +1951,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dprint@npm:0.66.2":
-  version: 0.66.2
-  resolution: "dprint@npm:0.66.2"
+"dprint@npm:0.66.3":
+  version: 0.66.3
+  resolution: "dprint@npm:0.66.3"
   dependencies:
-    "@dprint/android-arm64": "npm:0.66.2"
-    "@dprint/android-x64": "npm:0.66.2"
-    "@dprint/darwin-arm64": "npm:0.66.2"
-    "@dprint/darwin-x64": "npm:0.66.2"
-    "@dprint/freebsd-arm64": "npm:0.66.2"
-    "@dprint/freebsd-x64": "npm:0.66.2"
-    "@dprint/linux-arm64-glibc": "npm:0.66.2"
-    "@dprint/linux-arm64-musl": "npm:0.66.2"
-    "@dprint/linux-loong64-glibc": "npm:0.66.2"
-    "@dprint/linux-loong64-musl": "npm:0.66.2"
-    "@dprint/linux-ppc64-glibc": "npm:0.66.2"
-    "@dprint/linux-ppc64-musl": "npm:0.66.2"
-    "@dprint/linux-riscv64-glibc": "npm:0.66.2"
-    "@dprint/linux-riscv64-musl": "npm:0.66.2"
-    "@dprint/linux-s390x-glibc": "npm:0.66.2"
-    "@dprint/linux-x64-glibc": "npm:0.66.2"
-    "@dprint/linux-x64-musl": "npm:0.66.2"
-    "@dprint/win32-arm64": "npm:0.66.2"
-    "@dprint/win32-x64": "npm:0.66.2"
+    "@dprint/android-arm64": "npm:0.66.3"
+    "@dprint/android-x64": "npm:0.66.3"
+    "@dprint/darwin-arm64": "npm:0.66.3"
+    "@dprint/darwin-x64": "npm:0.66.3"
+    "@dprint/freebsd-arm64": "npm:0.66.3"
+    "@dprint/freebsd-x64": "npm:0.66.3"
+    "@dprint/linux-arm64-glibc": "npm:0.66.3"
+    "@dprint/linux-arm64-musl": "npm:0.66.3"
+    "@dprint/linux-loong64-glibc": "npm:0.66.3"
+    "@dprint/linux-loong64-musl": "npm:0.66.3"
+    "@dprint/linux-ppc64-glibc": "npm:0.66.3"
+    "@dprint/linux-ppc64-musl": "npm:0.66.3"
+    "@dprint/linux-riscv64-glibc": "npm:0.66.3"
+    "@dprint/linux-riscv64-musl": "npm:0.66.3"
+    "@dprint/linux-s390x-glibc": "npm:0.66.3"
+    "@dprint/linux-x64-glibc": "npm:0.66.3"
+    "@dprint/linux-x64-musl": "npm:0.66.3"
+    "@dprint/win32-arm64": "npm:0.66.3"
+    "@dprint/win32-x64": "npm:0.66.3"
   dependenciesMeta:
     "@dprint/android-arm64":
       optional: true
@@ -2015,7 +2015,7 @@ __metadata:
       optional: true
   bin:
     dprint: bin.cjs
-  checksum: 10c0/2a244e4c5e785ced163bd86327e15e247b5864b81a6ca59356a13b46980984c9cbc7c03b69781642ad9f4eba442d72d6da736d7d2e3f8e32176f43b1aeac0e95
+  checksum: 10c0/6df785f569dd6f2fff90254fd08f568443a5c6d276e2f1944ec49954b8148c9da8c3279b97c8e780eb4871f599dd275b0e0de8b60a85d235c941be6a1dade80e
   languageName: node
   linkType: hard
 
