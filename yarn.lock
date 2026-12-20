@@ -609,7 +609,7 @@ __metadata:
   resolution: "@hckr_/apify-keboola@workspace:packages/keboola"
   dependencies:
     "@fast-csv/parse": "npm:5.0.8"
-    "@thi.ng/atom": "npm:5.3.70"
+    "@thi.ng/atom": "npm:5.3.72"
   languageName: unknown
   linkType: soft
 
@@ -617,7 +617,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr_/apify-persistent-stats@workspace:packages/persistent-stats"
   dependencies:
-    "@thi.ng/atom": "npm:5.3.70"
+    "@thi.ng/atom": "npm:5.3.72"
   peerDependencies:
     apify: 4.0.0
   languageName: unknown
@@ -1042,10 +1042,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/api@npm:^8.12.28":
-  version: 8.12.28
-  resolution: "@thi.ng/api@npm:8.12.28"
-  checksum: 10c0/3257ba74eb0bd3a38cd9ecbcb4d87150419136d5bdc21ea715a9a1f5373738953eb5364688e19dd98200a8d4b54169c807092a9d8cac937c499c92d1e579575d
+"@thi.ng/api@npm:^8.12.29":
+  version: 8.12.29
+  resolution: "@thi.ng/api@npm:8.12.29"
+  checksum: 10c0/8fe86b4e0301ac2fc6a121132c641b95a104e8ba16cbfd00645e51a317b38ced891fa2ba087f291805ef4fc675fc6b3c9e6519fe80fe0ae063235917bea958ee
   languageName: node
   linkType: hard
 
@@ -1061,15 +1061,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/atom@npm:5.3.70":
-  version: 5.3.70
-  resolution: "@thi.ng/atom@npm:5.3.70"
+"@thi.ng/atom@npm:5.3.72":
+  version: 5.3.72
+  resolution: "@thi.ng/atom@npm:5.3.72"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/equiv": "npm:^2.1.117"
-    "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/paths": "npm:^5.2.48"
-  checksum: 10c0/7239ec20fd4592426827ccb9c4af2b5ef54b671170945fbd929bbd2e75565c60d2fbb4fb4532dd41d97df92e26fa876ab8ac550290cd6bb3c3ee01a90b2e13f7
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/equiv": "npm:^2.1.118"
+    "@thi.ng/errors": "npm:^2.6.19"
+    "@thi.ng/paths": "npm:^5.2.51"
+  checksum: 10c0/233e989ab53720e7a4f595e1aaac72acd595db714202ae0d31eadb189d0ec07e342b8d967b55ef66de1e0808b537ddd8810f6ba8fbd82ecc1fec149e82f1de4f
   languageName: node
   linkType: hard
 
@@ -1080,17 +1080,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.11.1":
-  version: 3.11.1
-  resolution: "@thi.ng/checks@npm:3.11.1"
-  checksum: 10c0/eb684ae33a3b413f7be32c167adcca89abafc631e8f02f893b6c0d802052b27fc7fccb1123a91b45e113897d57270120c526ef55dece4ab2c9b7d85a21cd079f
+"@thi.ng/checks@npm:^3.11.3":
+  version: 3.11.3
+  resolution: "@thi.ng/checks@npm:3.11.3"
+  checksum: 10c0/c6a4fc7b290662f308d54e19e33e475f0d7dcd25ca59de94c4bb4b6c3fb2fa289caa18ae7b359cbd05a21da49cedec77287fccf53efb449045c5e975e2f5010e
   languageName: node
   linkType: hard
 
-"@thi.ng/equiv@npm:^2.1.117":
-  version: 2.1.117
-  resolution: "@thi.ng/equiv@npm:2.1.117"
-  checksum: 10c0/1b9a8a4b99878c41574b05d75780ca7ddfba64efec01d41bcd1f90f1fd5d440109ad60f1ea9a8fe73d88a3a0ba7d2c0323422de8d41449af9f5791853afc3f87
+"@thi.ng/equiv@npm:^2.1.118":
+  version: 2.1.118
+  resolution: "@thi.ng/equiv@npm:2.1.118"
+  checksum: 10c0/a6f0a766218ab578403cd8b5634298eab87ac1ffdd07f4105a0a41900f00cc7dee6cc5ef6281c747847fb9c22ccc8334f0770714377e02292668e91c4d7ee8f3
   languageName: node
   linkType: hard
 
@@ -1108,10 +1108,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.17":
-  version: 2.6.17
-  resolution: "@thi.ng/errors@npm:2.6.17"
-  checksum: 10c0/9538b69a6b38982e06912c322a9c7f317429803e0ad9e91161595165d7f02ca54c290dd65209b6ec5c643bf6e8ff2adf7e6472df2e4a45f9721db2bf9272b316
+"@thi.ng/errors@npm:^2.6.19":
+  version: 2.6.19
+  resolution: "@thi.ng/errors@npm:2.6.19"
+  checksum: 10c0/bd239b06369241b05d2100d80f14a483b87dcc73c988d977b68b5d76d98d6f42ec8c2b89504dd12347343fc36e52e950877a9bbb59244a989a58b8ef168edc6c
   languageName: node
   linkType: hard
 
@@ -1126,14 +1126,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/paths@npm:^5.2.48":
-  version: 5.2.48
-  resolution: "@thi.ng/paths@npm:5.2.48"
+"@thi.ng/paths@npm:^5.2.51":
+  version: 5.2.51
+  resolution: "@thi.ng/paths@npm:5.2.51"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/errors": "npm:^2.6.17"
-  checksum: 10c0/335fd6e3f39d27cfd308ea7c8efa3409242124632c85abbe311a97a49ae24582ffb48270a12915e604c998f077a9e2a5418f570dc821768265b4dfe0aa7ee9e5
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/checks": "npm:^3.11.3"
+    "@thi.ng/errors": "npm:^2.6.19"
+  checksum: 10c0/47ee73a52ac73414af256f81836eb285f6f8d2c78f7bf5bb7fa3820d16241c466db672d0508b292f6015ba9029e3753692f2f7046ccf616dd015c709282fc7ae
   languageName: node
   linkType: hard
 
