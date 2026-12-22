@@ -489,10 +489,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fast-csv/format@npm:5.1.2":
-  version: 5.1.2
-  resolution: "@fast-csv/format@npm:5.1.2"
-  checksum: 10c0/6e0c82386b7595d72e7fb3c05e2739ce9287d2708d7a51e1485afc57bac10ef5277706c38aa21790dd86d3a970a8592613897e1834766a6fddce967adad8a668
+"@fast-csv/format@npm:6.2.3":
+  version: 6.2.3
+  resolution: "@fast-csv/format@npm:6.2.3"
+  checksum: 10c0/3f7872af2ea50e0de46caa9c8bf2673001574a30976cfdf4ea13dbabed1bec58d5958008b3f6ec427c4a4ff2f7c83b59a3d2b0a0a2fed29d1cd1eda4b28bc5d1
   languageName: node
   linkType: hard
 
@@ -571,7 +571,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr_/keboola-uploader@workspace:actors/keboola-uploader"
   dependencies:
-    "@fast-csv/format": "npm:5.1.2"
+    "@fast-csv/format": "npm:6.2.3"
     apify: "npm:4.0.0"
     apify-cli: "npm:1.15.0"
     byte-size: "npm:9.0.2"
