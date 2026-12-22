@@ -6,7 +6,7 @@
   "license": "EUPL-1.2",
   "description": "This is a Keboola Uploader actor.",
   "dependencies": {
-    "@fast-csv/format": "5.1.2",
+    "@fast-csv/format": "6.2.3",
     "apify": "4.0.0",
     "byte-size": "9.0.2",
     "node-gzip": "1.1.2"
