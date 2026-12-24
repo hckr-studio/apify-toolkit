@@ -15,7 +15,7 @@
   "types": "./types.d.ts",
   "dependencies": {
     "@fast-csv/parse": "6.2.3",
-    "@thi.ng/atom": "5.3.72"
+    "@thi.ng/atom": "5.3.73"
   },
   "peerDependecies": {
     "apify": ">=3.0.0"
